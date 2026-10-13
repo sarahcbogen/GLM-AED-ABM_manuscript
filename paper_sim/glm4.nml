@@ -154,7 +154,7 @@
    inflow_conc = 0
    init_depth_min = 0
    init_depth_max = 5
-   ptm_time_step = 0.01667 ! 1/60
+   ptm_time_step = 60 ! 0.01667 ! 1/60
    ptm_diffusivity = 1e-6
    particle_density = 1000
    particle_diameter = 1e-6
