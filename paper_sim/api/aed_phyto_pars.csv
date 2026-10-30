@@ -1,4 +1,4 @@
-'p_name', 'abphy', 'abphy_cold', 'abphy_hot'
+'p_name', 'green', 'cold', 'warm'
 'R_growth',5, 6.5, 2.5
 'T_std',15, 15, 15
 'T_opt',20, 8, 26
