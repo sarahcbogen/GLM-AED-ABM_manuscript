@@ -2,17 +2,26 @@
 
 This repository contains the assets needed to generate the analyses and figures used in our targeted GMD manuscript for GLM-AED-ABM.
 
-## Project Directory Structure (placeholder - need to fill in)
+## Project Directory Structure
 
 ```plaintext
-├── data/                          # Data used by the application
-│   └── demo_data.csv              # Example dataset for demonstration
-├── app.R                          # Main Shiny application file (or ui.R + server.R)
-├── data-availability-map.Rproj    # R project file
-└── README.md                      # Project documentation
+├── _build_gmd_figs.R              # Script to generate figures
+├── data/                          # Data used for validation
+│   ├── combine_chla_obs.R.R       # Script to prepare chla validation data
+│   └── combined_chla_obs.csv      # chla validation data
+├── figures/                       # Final image files            
+├── sims/                          # Model configuration and output files
+│   ├── create_companion_sims.R    # 
+│   ├── run_all_glm.sh             # Script for running all model simulations
+│   ├── sim_main/
+│   ├── sim_doubleKePhy/
+│   └── sim_noParts/
+└── README.md                      # Repository documentation
 ```
 
 ## Requirements
+
+The simulations are designed to be run 
 
 ### Software
 
