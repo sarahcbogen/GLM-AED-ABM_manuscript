@@ -31,14 +31,15 @@
 ! ENV: aed_environ
 !-----------------------------------------------------------
 &aed_environ
-   n_environs = 7
+   n_environs = 8
    environs = 'temperature',
               'layer_ht',
               'layer_area',
               'layer_vol',
               'depth',
               'extc_coef',
-              'bioextc'
+              'bioextc',
+              'par'
 
    n_sheet_environs = 3
    sheet_environs = 'par_sf',
@@ -53,9 +54,9 @@
    n_zones = 2 
    active_zones = 1, 2
    Fsed_oxy = -40.0, -20.0
-   Fsed_amm = 0.2, 0.2
+   Fsed_amm = 0.05, 0.05 ! 0.1, 0.1 ! 0.2, 0.2
    Fsed_nit = -0.175,-0.175  
-   Fsed_frp = 0.14, 0.14 ! 0.17, 0.17 ! 0.1475, 0.1475
+   Fsed_frp = 0.14, 0.14 ! 0.15, 0.15 ! 0.17, 0.17 ! 0.14, 0.14 ! 0.13, 0.13 ! 0.12, 0.12 ! 0.17, 0.17 ! 0.1475, 0.1475
 /
 !###############################################################################
 ! OXY: aed_oxygen - AED oxygen model
