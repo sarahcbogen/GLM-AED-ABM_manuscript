@@ -2,3 +2,10 @@
 sim_main/data/
 sim_main/output/
 .DS_Store
+
+sim_main_hourly/data/
+sim_main_hourly/output/
+sim_noParts/data/
+sim_noParts/output/
+sim_doubleKePhy/data/
+sim_doubleKePhy/output/
