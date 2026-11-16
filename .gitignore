@@ -1,1 +1,9 @@
 .DS_Store
+
+data/filt-chla_2014_2025.csv
+data/ctd_2013_2025.csv
+
+figures/*.pdf
+figures/*.png
+
+sims/*/output/
