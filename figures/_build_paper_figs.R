@@ -1,10 +1,8 @@
-# build_gmd_plots.R
+# Script name: _build_paper_figs.R
 # Author: S. Bogen
 #
 # Generates plot files for GMD manuscript
 # Assumes all simulations have already been run.
-# Notes on GMD requirements - no figure limit. fonts should be included in 
-#                             figure files, etc
 
 # Libraries --------------------------------------------------------------------
 
@@ -16,7 +14,7 @@ library(tidyr)
 library(patchwork)
 library(glmtools) # GLEON version - also depends on GLMr
 library(ggh4x) # For facet grid in bio feedback plot
-library(scales)
+# library(scales)
 
 # Setup ------------------------------------------------------------------------
 
@@ -25,11 +23,11 @@ particles_nc <- "./sims/sim_main/output/output.nc"
 particles_glm_nml <- "./sims/sim_main/glm4.nml"
 noParts_nc <- "./sims/sim_noParts/output/output.nc"
 
-# Time range for simulation output
+# Time range for simulation output (including spin-up)
 sim_start_str <- '2013-07-02 00:00:00'
 sim_end_str <- '2016-12-31 23:00:00'
 
-# Time range for plotting and analysis
+# Time range for plotting and analysis (omitting spin-up)
 plt_start_str <- '2015-01-01 00:00:00'
 plt_end_str <- '2016-12-31 23:00:00'
 
