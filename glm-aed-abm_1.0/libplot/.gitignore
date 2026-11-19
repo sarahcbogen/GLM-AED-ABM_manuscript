@@ -1,0 +1,6 @@
+*.o
+libplot.a
+tstfont
+tstmap
+.DS_Store
+.*.swp
