@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# Run GLM in each simulation directory
+# Run GLM for sim_main, sim_noParts, and sim_doubleKePhy
 
 script_dir="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 glm_exe="/workspaces/phyto_workspace/AED_Tools/GLM/glm"
