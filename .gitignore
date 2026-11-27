@@ -12,5 +12,8 @@ sims/sim_main_hourly/
 sims/sim_noParts/
 sims/*/output/
 
+*.RData
+*.Rhistory
+
 
 *.zip
