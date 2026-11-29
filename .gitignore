@@ -4,6 +4,10 @@ data/filt-chla_2014_2025.csv
 data/ctd_2013_2025.csv
 data/edi.*
 
+README.html
+
+*/output
+
 figures/*.pdf
 figures/*.png
 
