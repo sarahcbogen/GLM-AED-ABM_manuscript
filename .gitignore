@@ -5,7 +5,7 @@ data/edi.*
 
 README.html
 
-*/output
+*/output/
 
 figures/*.pdf
 figures/*.png
