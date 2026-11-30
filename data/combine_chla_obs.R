@@ -34,8 +34,6 @@ out_path   <- if (length(args) >= 3) args[3] else "combined_chla_obs.csv"
 reservoir <- "FCR"
 site_num  <- 50
 
-# Fetch data from EDI
-
 # data prep functions ----------------------------------------------------------
 
 load_ctd <- function() {
