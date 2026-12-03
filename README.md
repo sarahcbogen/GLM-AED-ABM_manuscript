@@ -123,7 +123,7 @@ GLM-AED-ABM simulations associated with the manuscript are contained in the `sim
 cd /workspace/sims/
 ```
 
-The primary simulation configuration `sim_main/` is provided. The additional paper simulations `sim_noParts`, `sim_doubleKePhy`, and `sim_main_hourly' must first be derived from `sim_main/' by running the following script:
+The primary simulation configuration `sim_main/` is provided. The additional paper simulations `sim_noParts`, `sim_doubleKePhy`, and `sim_main_hourly` must first be derived from `sim_main/` by running the following script:
 
 ```bash
 ./create_companion_sims.R
@@ -172,6 +172,7 @@ devtools::install_github("GLEON/glmtools")
 To prepare chlorophyll a validation data for use in the figure generation script, the published data must be downloaded from the EDI website at the following DOIs:
 
 https://doi.org/10.6073/pasta/96955da18a4bb1d01137837e73e79d5e
+
 https://doi.org/10.6073/pasta/6e20223ea2c07feba4dbf5934d8a5b75
 
 In both cases, select the "Full Data Package (Zip)" download button, unzip the downloaded folder, and place the full folder in the `data/` subdirectory such that:
